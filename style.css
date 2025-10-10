@@ -1,0 +1,177 @@
+/* ======================================= */
+/* GLOBAL & BASE STYLES */
+/* ======================================= */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; 
+    color: #333;
+}
+
+/* --- Header & Menu Bar --- */
+.header {
+    border-bottom: 2px solid #ccc;
+}
+
+.title-bar {
+    background-color: #008000; 
+    color: white;
+    padding: 5px 10px;
+    font-size: 14px;
+    font-weight: bold;
+    border-bottom: 1px solid #006400;
+}
+
+.menu-bar {
+    background-color: #e0e0e0;
+    padding: 3px 10px;
+    border-bottom: 1px solid #aaa;
+    display: flex; 
+}
+
+.menu-bar span {
+    margin-right: 15px;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 2px 0;
+}
+
+/* ======================================= */
+/* MAIN CONTENT & APP LOOK */
+/* ======================================= */
+.main-content {
+    background-color: #ccffcc; 
+    padding: 20px;
+    min-height: 80vh; 
+    border: 1px solid #006400;
+    margin: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    /* Tambahan: Pastikan main-content tidak melebihi layar di perangkat mobile */
+    box-sizing: border-box; 
+    width: auto;
+}
+
+.app-title {
+    text-align: center;
+    color: #006400; 
+    font-size: 36px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 3px rgba(0,0,0,0.3); 
+}
+
+/* ======================================= */
+/* FILTER CONTROLS (Layout Vertikal & FIX Lebar) */
+/* ======================================= */
+.filter-controls-container {
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px; 
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #eafaea; 
+    border: 1px solid #009900;
+    border-radius: 5px;
+}
+
+.filter-group {
+    display: flex;
+    align-items: center; 
+}
+
+.filter-group label {
+    font-size: 14px;
+    margin-right: 5px;
+    font-weight: bold;
+    min-width: 100px; 
+    color: #004d00;
+}
+
+.filter-controls-container select {
+    padding: 5px;
+    border: 1px solid #009900;
+    border-radius: 3px;
+    font-size: 12px;
+    flex-grow: 1; 
+    min-width: 0; /* 🔥 FIX KRUSIAL: Memaksa elemen Select untuk mengecil sesuai batas parent */
+    background-color: white;
+}
+
+#refresh-button {
+    align-self: flex-start; 
+    margin-top: 5px; 
+    padding: 8px 20px;
+    background-color: #4CAF50; 
+    color: white;
+    border: 1px solid #006400;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+#refresh-button:hover {
+    background-color: #388E3C;
+}
+
+/* ======================================= */
+/* DATA TABLE */
+/* ======================================= */
+.data-table-container {
+    background-color: #eaffea; 
+    border: 1px solid #006400;
+    
+    overflow-x: auto; 
+    overflow-y: auto; 
+    height: 400px; 
+    width: 100%; 
+    border-radius: 3px;
+}
+
+#pesticide-table {
+    min-width: 100%; 
+    width: max-content; 
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+#pesticide-table th {
+    position: sticky; 
+    top: 0; 
+    z-index: 10; 
+    
+    background-color: #009900; 
+    color: white;
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #006400;
+    white-space: nowrap; 
+}
+
+#pesticide-table td {
+    padding: 6px;
+    border: 1px solid #aaffaa;
+    background-color: #ccffcc; 
+    white-space: nowrap; 
+    border-left: none;
+    border-right: none;
+}
+
+#pesticide-table tbody tr:nth-child(even) td {
+    background-color: #e0ffee; 
+}
+
+/* ======================================= */
+/* FOOTER BAR */
+/* ======================================= */
+.footer-bar {
+    background-color: #e0e0e0;
+    color: #333;
+    padding: 3px 10px;
+    font-size: 10px;
+    border-top: 1px solid #aaa;
+    display: flex;
+    justify-content: space-between;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Database Pestisida V.1.0.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <div class="title-bar">
+            Aplikasi Database Pestisida V.1.0.0
+        </div>
+        <div class="menu-bar">
+            <span>File</span>
+            <span>Tool</span>
+            <span>Registrasi</span>
+            <span>About</span>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <h1 class="app-title">DATABASE PESTISIDA</h1>
+        
+        <div class="filter-controls-container">
+            
+            <div class="filter-group">
+                <label for="bahan-aktif">Bahan Aktif</label>
+                <select id="bahan-aktif">
+                    <option value="">-- Pilih Bahan Aktif --</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="merk-dagang">Merk Dagang</label>
+                <select id="merk-dagang">
+                    <option value="">-- Pilih Merk Dagang --</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="jenis-komoditi">Jenis Komoditi</label>
+                <select id="jenis-komoditi">
+                    <option value="">-- Pilih Komoditi --</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="jenis-hama">Jenis Hama</label>
+                <select id="jenis-hama">
+                    <option value="">-- Pilih Hama --</option>
+                </select>
+            </div>
+
+            <button id="refresh-button">Refresh</button>
+        </div>
+        <div class="data-table-container">
+            <table id="pesticide-table">
+                <thead>
+                    <tr>
+                        <th>Bahan Aktif</th>
+                        <th>Merk Dagang</th>
+                        <th>Kelompok Pestisida</th>
+                        <th>Tanaman</th>
+                        <th>OPTS Sasaran</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td colspan="5" style="text-align:center;">Memuat data...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer-bar">
+        <span class="ip-address">192.168.2.1</span>
+        <span class="status-info">Chrome Web | Add shortcut</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
